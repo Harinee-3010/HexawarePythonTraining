@@ -1,18 +1,3 @@
-/*
-MYSQL CONSTRAINTS - SINGLE RUNNABLE PRACTICE TEMPLATE
-Based on: MySQL Constraints Detailed Practical Handbook (25 pages)
-Target: MySQL 8.0.16+ / MySQL 8.4, InnoDB
-
-HOW TO RUN:
-1. Open this file in MySQL Workbench.
-2. Connect to your LOCAL MySQL server.
-3. Execute the whole script.
-
-This script uses a separate database: ConstraintsTrainingDB.
-It drops/recreates only its own practice tables so it can be rerun.
-Invalid examples are written as comments so the complete script runs without stopping.
-To see a rejected constraint, uncomment and execute that one statement separately.
-*/
 
 CREATE DATABASE IF NOT EXISTS ConstraintsTrainingDB;
 USE ConstraintsTrainingDB;
