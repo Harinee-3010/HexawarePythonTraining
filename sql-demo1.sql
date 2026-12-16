@@ -1,16 +1,4 @@
-/*
-MYSQL CRUD & SQL COMPLETE HANDBOOK
-Single-script practice template based on the uploaded 32-page handbook.
-Target: MySQL 8.0.16+ | Run in MySQL Workbench or mysql client.
 
-IMPORTANT:
-- This script creates/uses a training database named EmployeeDB.
-- It resets only the two practice tables in EmployeeDB at the beginning.
-- Run against a local practice server, never production.
-- The UPDATE/DELETE examples use transactions and ROLLBACK to preserve sample data.
-- Run the terminal-only export/import commands at the bottom in your system terminal,
-  not in the SQL editor.
-*/
 
 CREATE DATABASE IF NOT EXISTS EmployeeDB;
 USE EmployeeDB;
